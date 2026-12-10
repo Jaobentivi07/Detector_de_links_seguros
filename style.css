@@ -1,5 +1,7 @@
 body{
     background-image: url("https://i.pinimg.com/736x/a9/58/84/a95884f7020503b3dceda19f88d229ef.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;

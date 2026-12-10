@@ -1,0 +1,36 @@
+body{
+    background-image: url("https://i.pinimg.com/736x/a9/58/84/a95884f7020503b3dceda19f88d229ef.jpg");
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+
+}
+
+button{
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #3333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #555;
+}
+
+#resultado{
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 6px;
+}

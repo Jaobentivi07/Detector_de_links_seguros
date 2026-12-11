@@ -63,4 +63,4 @@ Você pode testar o Detector de Links Suspeitos pelo GitHub Pages:
 
 Desenvolvido por **Jaobentivi07**.
 
-Projeto criado com o objetivo de praticar lógica de programação, manipulação do DOM e desenvolvimento web utilizando JavaScript.
+Projeto criado com o objetivo de praticar lógica de programação, e para fins de estudos ultilizando JavaScript.
